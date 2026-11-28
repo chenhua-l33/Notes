@@ -28,11 +28,135 @@ Wildcard
   
 filter out in a glob: a `!` or (in newer versions of bash) a `^`, the glob inverts, and that bracket instance matches characters that aren't listed
 
+# Pwn.college
 
+## Linux essentials
+
+### File descriptors and stderr redirection
+FDs:
+- FD 0: Standard Input
+- FD 1: Standard Output
+- FD 2: Standard Error
+
+`>` implies `1>`:
+```
+echo hi > asdf    ==    echo hi 1> asdf
+```
+Redirect stderr:
+```
+/challenge/run 2> errors.log
+```
+Redirect both separately:
+```
+some_command > output.log 2> errors.log
+```
+
+### Append redirection `>>`
+`>` truncates/creates; `>>` appends:
+```
+hacker@dojo:~$ echo pwn > outfile
+hacker@dojo:~$ echo college >> outfile
+hacker@dojo:~$ cat outfile
+pwn
+college
+```
+
+### Redirect stderr into a pipe
+`|` only redirects stdout (FD 1); there is no `2|`. Use `>&` to redirect one FD to another:
+```
+command 2>&1 | grep pattern
+```
+This merges stderr into stdout, then pipes the combined stream.
+
+### tee
+Duplicates stdin to stdout and to any number of files:
+```
+hacker@dojo:~$ echo hi | tee pwn college
+hi
+hacker@dojo:~$ cat pwn
+hi
+hacker@dojo:~$ cat college
+hi
+```
+Useful for debugging a pipeline: `command_1 | tee cmd1_output | command_2`, then inspect `cmd1_output`.
+
+### sed substitution
+`sed "s/oldword/newword/g"`
+- `s/` — substitute
+- `oldword` — pattern to replace
+- `newword` — replacement
+- `/g` — global (all occurrences)
+
+Use to filter garbage mixed into a line, e.g. remove `FAKEFLAG` between flag characters:
+```
+/challenge/run | sed "s/FAKEFLAG//g"
+```
+
+### Process substitution
+Linux follows "everything is a file": the shell can hook program input/output to file-like arguments.
+
+**Input process substitution** `<（command）` — run command, hook its stdout to a temporary named pipe (e.g. `/dev/fd/63`):
+```
+hacker@dojo:~$ cat <(echo hi)
+hi
+hacker@dojo:~$ diff <(command1) <(command2)
+```
+Useful for diffing command outputs instead of saving files first.
+
+**Output process substitution** `>（command）` — run command, hook its stdin to a temporary named pipe; writing to the file feeds the command:
+```
+hacker@dojo:~$ echo HACK | tee >(rev)
+HACK
+KCAH
+```
+`tee` never sees `>(rev)`; the shell substitutes the pipe path before launching tee.
+
+Equivalences:
+```
+echo hi | rev          ==  echo hi > >(rev)
+echo hi | rev | rev    ==  echo hi > >(rev | rev)
+```
+Process substitution is specialized; don't overuse it.
+
+### FIFOs (Named Pipes)
+FIFO = First (byte) In, First (byte) Out. A persistent named pipe on the filesystem.
+
+Create with `mkfifo`:
+```
+hacker@dojo:~$ mkfifo my_pipe
+hacker@dojo:~$ ls -l my_pipe
+prw-r--r-- 1 hacker hacker 0 Jan 1 12:00 my_pipe
+```
+The `p` at the start of permissions indicates a pipe (vs `-` for normal files).
+
+Differences from regular files:
+- No disk storage: data passes directly between processes in memory
+- Ephemeral data: once read, it's gone
+- Automatic synchronization: writers block until readers are ready, and vice-versa
+- Supports multiple readers and writers
+
+FIFOs **block** operations until both read and write sides are ready:
+```
+hacker@dojo:~$ mkfifo myfifo
+hacker@dojo:~$ echo pwn > myfifo    # hangs until a reader opens it
+```
+In another terminal:
+```
+hacker@dojo:~$ cat myfifo
+pwn
+```
+
+### Redirect stdout and stderr to different programs
+`|` only links stdout to the next command's stdin. To keep stdout and stderr unmixed while sending each to a different program, combine `>()`, `2>`, and `|`:
+```
+/challenge/hack > >( /challenge/planet ) 2> >( /challenge/the )
+```
+- `> >(planet)` sends stdout to planet
+- `2> >(the)` sends stderr to the
 
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjUxMjExOTgzLDE0MDY3NjQxMywtMTkyNj
-A4MjI0MSw4MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbMjAwOTA2NjU5NiwyNTEyMTE5ODMsMTQwNj
+c2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
