@@ -28,10 +28,6 @@ Wildcard
   
 filter out in a glob: a `!` or (in newer versions of bash) a `^`, the glob inverts, and that bracket instance matches characters that aren't listed
 
-# Pwn.college
-
-## Linux essentials
-
 ### File descriptors and stderr redirection
 FDs:
 - FD 0: Standard Input
@@ -157,6 +153,6 @@ pwn
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjAwOTA2NjU5NiwyNTEyMTE5ODMsMTQwNj
-c2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2Nz
+Y0MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
 -->
