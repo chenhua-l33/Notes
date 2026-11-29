@@ -158,11 +158,15 @@ List processes: `ps`:
 - `x` list processes that aren't running in a terminal
 - `u` user-readable output
 
-`kill` to terminate
+`kill` to terminate process, passing process identifier `PID` from `ps`
+
+Ctrl
+- Ctrl + C : interrupt application waiting on input from the terminal
+- Ctrl + Z : suspend processes to the background
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTMzNjE0MjI3MSw0ODg5ODc3NDYsMjM4Mz
+eyJoaXN0b3J5IjpbMTcwMTIyNzE1Miw0ODg5ODc3NDYsMjM4Mz
 EwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5MjYwODIyNDEs
 ODI2NDMxNTMxXX0=
 -->
