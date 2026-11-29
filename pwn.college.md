@@ -184,10 +184,12 @@ echo $?
 
 `sudo` defaults to running a command as `root`
 
+[How to `sudo` safely](https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file)
+
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNDU5NTMyMjczLDUxMjExMTc2Niw0ODg5OD
-c3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5
-MjYwODIyNDEsODI2NDMxNTMxXX0=
+eyJoaXN0b3J5IjpbLTEzOTM2NzU5NjgsNTEyMTExNzY2LDQ4OD
+k4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywt
+MTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
 -->
