@@ -178,13 +178,13 @@ echo $?
 
 [John the Ripper](https://www.openwall.com/john/) to crack password
 
-`su` to become root user
+`su` to become root user, launch a s
 
 `su user-name` to become user
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTMzNTY3MzIxMCw1MTIxMTE3NjYsNDg4OT
+eyJoaXN0b3J5IjpbLTYyODg1Njg0Myw1MTIxMTE3NjYsNDg4OT
 g3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0x
 OTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
