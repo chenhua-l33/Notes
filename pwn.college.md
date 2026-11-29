@@ -170,14 +170,14 @@ Starting a process from background: append a `&` to the command
 
 Fetch process exit code:
 ```sh
-# access the exit code of most-
+#access the exit code of most recently terminated command using the ? variable
 touch test
 echo $?
 ```
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTQ2OTYzMzAxLDQ4ODk4Nzc0NiwyMzgzMT
+eyJoaXN0b3J5IjpbNTEyMTExNzY2LDQ4ODk4Nzc0NiwyMzgzMT
 A5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywtMTkyNjA4MjI0MSw4
 MjY0MzE1MzFdfQ==
 -->
