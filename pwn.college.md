@@ -163,13 +163,21 @@ List processes: `ps`:
 Ctrl
 - Ctrl + C : interrupt application waiting on input from the terminal
 - Ctrl + Z : suspend processes to the background -- resume with `fg` command, resume in background with `bg` command
-  Suspended process will appear `T` in `STAT` in `ps`
   
+Suspended process will appear `T` in `STAT` in `ps`
+  
+Starting a process from background: append a `&` to the command
 
+Fetch process exit code:
+```sh
+# access the exit code of most-
+touch test
+echo $?
+```
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIxMzY1NDc1MTEsNDg4OTg3NzQ2LDIzOD
-MxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQx
-LDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbMTQ2OTYzMzAxLDQ4ODk4Nzc0NiwyMzgzMT
+A5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywtMTkyNjA4MjI0MSw4
+MjY0MzE1MzFdfQ==
 -->
