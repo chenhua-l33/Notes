@@ -153,10 +153,16 @@ pwn
 ### Processes
 [flow control in terminal](https://catern.com/posts/terminal_quirks.html)
 
+List processes: `ps`:
+- `a` list processes for all users
+- `x` list processes that aren't running in a terminal
+- `u` user-readable output
+
+`kill` to terminate
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMT
-E5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
-
+eyJoaXN0b3J5IjpbMTMzNjE0MjI3MSw0ODg5ODc3NDYsMjM4Mz
+EwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5MjYwODIyNDEs
+ODI2NDMxNTMxXX0=
 -->
