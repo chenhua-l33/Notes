@@ -178,13 +178,16 @@ echo $?
 
 [John the Ripper](https://www.openwall.com/john/) to crack password
 
-`su` to become root user, launch a s
+`su` to become root user, launch a shell as a specified user
 
 `su user-name` to become user
 
+`sudo` defaults to running a command as `root`
+
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTYyODg1Njg0Myw1MTIxMTE3NjYsNDg4OT
-g3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0x
-OTI2MDgyMjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbNDU5NTMyMjczLDUxMjExMTc2Niw0ODg5OD
+c3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5
+MjYwODIyNDEsODI2NDMxNTMxXX0=
 -->
