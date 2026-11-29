@@ -174,10 +174,13 @@ Fetch process exit code:
 touch test
 echo $?
 ```
-  
+### User
+[John the Ripper](https://www.openwall.com/john/)
+
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTEyMTExNzY2LDQ4ODk4Nzc0NiwyMzgzMT
-A5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywtMTkyNjA4MjI0MSw4
-MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbLTg3MjIwMTIxOSw1MTIxMTE3NjYsNDg4OT
+g3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0x
+OTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
