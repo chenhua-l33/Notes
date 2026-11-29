@@ -177,10 +177,11 @@ echo $?
 ### User
 [John the Ripper](https://www.openwall.com/john/)
 
-
+`su` to become root user
+	
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTg3MjIwMTIxOSw1MTIxMTE3NjYsNDg4OT
+eyJoaXN0b3J5IjpbMTQzODYwMTIxNiw1MTIxMTE3NjYsNDg4OT
 g3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0x
 OTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
