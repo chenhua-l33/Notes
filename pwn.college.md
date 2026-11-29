@@ -150,9 +150,13 @@ pwn
 - `> >(planet)` sends stdout to planet
 - `2> >(the)` sends stderr to the
 
+### Processes
+[flow control in terminal](https://catern.com/posts/terminal_quirks.html)
+
   
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2Nz
-Y0MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
+eyJoaXN0b3J5IjpbNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMT
+E5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+
 -->
