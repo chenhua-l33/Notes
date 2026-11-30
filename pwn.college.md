@@ -194,10 +194,13 @@ Rights - What can the subject do to the object
 
 Access Control lists
 i.e. object g has two processes p, and q, p has read right, and q has read and own right
-Each col of the access matrix is stored with the object
+
+Each col of the access matrix is stored with the object, row of access matrix is stored with the object
+
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTc5NjA0NjUxMSwxNjk2ODk1OTE0LC0xMz
+eyJoaXN0b3J5IjpbLTU3MDY1NTczMCwxNjk2ODk1OTE0LC0xMz
 kzNjc1OTY4LDUxMjExMTc2Niw0ODg5ODc3NDYsMjM4MzEwOTUw
 LDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5MjYwODIyNDEsODI2ND
 MxNTMxXX0=
