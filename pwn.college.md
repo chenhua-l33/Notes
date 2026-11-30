@@ -214,12 +214,16 @@ e.g.:
 
 Setting permissions explicitly with `chmod u=..,g=..,o=.. [FILE]`, i.e.`u=-` means user has no right with the file
 
+"Set User ID" (SUID) permission allows user to run a program as the owner of that program's file
 
+```sh
+
+```
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTk5NDk3ODMwOSwxMDM2MjA4NjcxLC0xND
-YxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5
-NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LD
-IzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgy
-MjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbLTk2MTg0MDYxMSwtOTk0OTc4MzA5LDEwMz
+YyMDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1
+NTczMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Ni
+w0ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0
+MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
 -->
