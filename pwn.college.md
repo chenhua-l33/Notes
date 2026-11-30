@@ -194,14 +194,15 @@ Rights - What can the subject do to the object
 
 Access Control lists
 i.e. object g has two processes p, and q, p has read right, and q has read and own right
-
+Per-Object basis: File a: User: rights ... File b: User: rights...
 Each col of the access matrix is stored with the object, row of access matrix is stored with the object
+Per-Subject basis: user: Rights: File a, Rights: File b
 
-
+Least Pri
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTU3MDY1NTczMCwxNjk2ODk1OTE0LC0xMz
-kzNjc1OTY4LDUxMjExMTc2Niw0ODg5ODc3NDYsMjM4MzEwOTUw
-LDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5MjYwODIyNDEsODI2ND
-MxNTMxXX0=
+eyJoaXN0b3J5IjpbMTg1ODExODI2OCwtNTcwNjU1NzMwLDE2OT
+Y4OTU5MTQsLTEzOTM2NzU5NjgsNTEyMTExNzY2LDQ4ODk4Nzc0
+NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywtMTkyNj
+A4MjI0MSw4MjY0MzE1MzFdfQ==
 -->
