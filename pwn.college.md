@@ -199,10 +199,14 @@ Each col of the access matrix is stored with the object, row of access matrix is
 Per-Subject basis: user: Rights: File a, Rights: File b
 
 Least Privilege
+
+`chown [user] [filename]` change file ownership
+`chgrp [group] []`
+ 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzNzAzMDY1NzQsLTU3MDY1NTczMCwxNj
-k2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0ODg5ODc3
-NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5Mj
-YwODIyNDEsODI2NDMxNTMxXX0=
+eyJoaXN0b3J5IjpbLTk0NzQwMjA0OSwtMTM3MDMwNjU3NCwtNT
+cwNjU1NzMwLDE2OTY4OTU5MTQsLTEzOTM2NzU5NjgsNTEyMTEx
+NzY2LDQ4ODk4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MD
+Y3NjQxMywtMTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
 -->
