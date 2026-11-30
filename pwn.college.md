@@ -186,10 +186,15 @@ echo $?
 
 [How to `sudo` safely](https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file)
 
+### Access Control
+
+Subject - Things in the system that can act
+Object - Assets or objects in the system
+Rights - What can the subject do to the object
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEzOTM2NzU5NjgsNTEyMTExNzY2LDQ4OD
-k4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywt
-MTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbMTY5Njg5NTkxNCwtMTM5MzY3NTk2OCw1MT
+IxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMs
+MTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
