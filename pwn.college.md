@@ -215,15 +215,19 @@ e.g.:
 Setting permissions explicitly with `chmod u=..,g=..,o=.. [FILE]`, i.e.`u=-` means user has no right with the file
 
 "Set User ID" (SUID) permission allows user to run a program as the owner of that program's file
-
-```sh
-
+```console
+hacker@dojo:~$ ls -l /usr/bin/sudo
+-rwsr-xr-x 1 root root 232416 Dec 1 11:45 /usr/bin/sudo
+hacker@dojo:~$
 ```
+`s` means the program is executable with SUID, as owner of a file, you can set a file's SUID bit by using:
+`chmod u+s [program]`
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTk2MTg0MDYxMSwtOTk0OTc4MzA5LDEwMz
-YyMDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1
-NTczMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Ni
-w0ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0
-MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
+eyJoaXN0b3J5IjpbLTE1NTExNTg4ODQsLTk5NDk3ODMwOSwxMD
+M2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2
+NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3Nj
+YsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2
+NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
