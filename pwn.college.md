@@ -192,9 +192,13 @@ Subject - Things in the system that can act
 Object - Assets or objects in the system
 Rights - What can the subject do to the object
 
+Access Control lists
+i.e. object g has two processes p, and q, p has read right, and q has read and own right
+Each col of the access matrix is stored with the object
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTY5Njg5NTkxNCwtMTM5MzY3NTk2OCw1MT
-IxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMs
-MTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbMTc5NjA0NjUxMSwxNjk2ODk1OTE0LC0xMz
+kzNjc1OTY4LDUxMjExMTc2Niw0ODg5ODc3NDYsMjM4MzEwOTUw
+LDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5MjYwODIyNDEsODI2ND
+MxNTMxXX0=
 -->
