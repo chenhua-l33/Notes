@@ -201,12 +201,12 @@ Per-Subject basis: user: Rights: File a, Rights: File b
 Least Privilege
 
 `chown [user] [filename]` change file ownership
-`chgrp [group] []`
+`chgrp [group] [filename]`change file group ownership
  
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTk0NzQwMjA0OSwtMTM3MDMwNjU3NCwtNT
-cwNjU1NzMwLDE2OTY4OTU5MTQsLTEzOTM2NzU5NjgsNTEyMTEx
-NzY2LDQ4ODk4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MD
-Y3NjQxMywtMTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLT
+U3MDY1NTczMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjEx
+MTc2Niw0ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxND
+A2NzY0MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
 -->
