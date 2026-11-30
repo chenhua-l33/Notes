@@ -207,11 +207,13 @@ Least Privilege
 Specify MODE in two ways: as a modification of the existing permissions mode, as a completely new mode to overwrite the old one.
 MODE FORMAT `WHO+/-WHAT` WHO is user/group/other, WHAT is read/write/execute
 e.g.:
-`u+r` adds read access to the user's permissions
-`g+wx`
+- `u+r` adds read access to the user's permissions
+- `g+wx`adds write and execute access to the group's permissions
+- `o-w` removes write access for other users
+- `a-r`
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNTU3NDIyNjYzLC0xNDYxOTcyOTg4LC0xMz
+eyJoaXN0b3J5IjpbOTU1NTExNTUxLC0xNDYxOTcyOTg4LC0xMz
 cwMzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3
 NTk2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNT
 EyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUz
