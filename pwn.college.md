@@ -203,10 +203,13 @@ Least Privilege
 `chown [user] [filename]` change file ownership
 `chgrp [group] [filename]`change file group ownership
  
+ `chmod [OPTIONS] MODE FILE` 
+Specify MODE in two ways: as a modification of the existing permissions mode, as a completely new mode to overwrite the old one.
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLT
-U3MDY1NTczMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjEx
-MTc2Niw0ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxND
-A2NzY0MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
+eyJoaXN0b3J5IjpbNzczNjQyOTA4LC0xNDYxOTcyOTg4LC0xMz
+cwMzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3
+NTk2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNT
+EyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUz
+MV19
 -->
