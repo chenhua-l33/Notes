@@ -210,12 +210,13 @@ e.g.:
 - `u+r` adds read access to the user's permissions
 - `g+wx`adds write and execute access to the group's permissions
 - `o-w` removes write access for other users
-- `a-r`
+- `a-rwx`removes all permissions for user, group and others
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbOTU1NTExNTUxLC0xNDYxOTcyOTg4LC0xMz
-cwMzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3
-NTk2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNT
-EyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUz
-MV19
+eyJoaXN0b3J5IjpbMTAzNjIwODY3MSwtMTQ2MTk3Mjk4OCwtMT
+M3MDMwNjU3NCwtNTcwNjU1NzMwLDE2OTY4OTU5MTQsLTEzOTM2
+NzU5NjgsNTEyMTExNzY2LDQ4ODk4Nzc0NiwyMzgzMTA5NTAsMj
+UxMjExOTgzLDE0MDY3NjQxMywtMTkyNjA4MjI0MSw4MjY0MzE1
+MzFdfQ==
 -->
