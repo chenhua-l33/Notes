@@ -198,11 +198,11 @@ Per-Object basis: File a: User: rights ... File b: User: rights...
 Each col of the access matrix is stored with the object, row of access matrix is stored with the object
 Per-Subject basis: user: Rights: File a, Rights: File b
 
-Least Pri
+Least Privilege
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTg1ODExODI2OCwtNTcwNjU1NzMwLDE2OT
-Y4OTU5MTQsLTEzOTM2NzU5NjgsNTEyMTExNzY2LDQ4ODk4Nzc0
-NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MDY3NjQxMywtMTkyNj
-A4MjI0MSw4MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbLTEzNzAzMDY1NzQsLTU3MDY1NTczMCwxNj
+k2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0ODg5ODc3
+NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5Mj
+YwODIyNDEsODI2NDMxNTMxXX0=
 -->
