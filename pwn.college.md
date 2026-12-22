@@ -226,13 +226,15 @@ hacker@dojo:~$
 ## Computing
 ### x86 programs
 use `syscall` to exit a program
+- `rax` system call number: what to do
+- `rdi` how to
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTIxMjk2MzI1MTgsLTE1NTExNTg4ODQsLT
-k5NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcw
-MzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NT
-k2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEy
-MTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV
-19
+eyJoaXN0b3J5IjpbMTc3NDM2NzIxNywtMjEyOTYzMjUxOCwtMT
+U1MTE1ODg4NCwtOTk0OTc4MzA5LDEwMzYyMDg2NzEsLTE0NjE5
+NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1NTczMCwxNjk2ODk1OT
+E0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0ODg5ODc3NDYsMjM4
+MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MTMsLTE5MjYwODIyND
+EsODI2NDMxNTMxXX0=
 -->
