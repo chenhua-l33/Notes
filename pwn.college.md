@@ -223,11 +223,16 @@ hacker@dojo:~$
 `s` means the program is executable with SUID, as owner of a file, you can set a file's SUID bit by using:
 `chmod u+s [program]`
 
+## Computing
+### x86 programs
+
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE1NTExNTg4ODQsLTk5NDk3ODMwOSwxMD
-M2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2
-NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3Nj
-YsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2
-NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbLTE4MDcyOTE4NjIsLTE1NTExNTg4ODQsLT
+k5NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcw
+MzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NT
+k2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEy
+MTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV
+19
 -->
