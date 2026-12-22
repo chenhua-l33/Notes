@@ -225,11 +225,11 @@ hacker@dojo:~$
 
 ## Computing
 ### x86 programs
-
+use `syscall` to exit a program
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE4MDcyOTE4NjIsLTE1NTExNTg4ODQsLT
+eyJoaXN0b3J5IjpbLTIxMjk2MzI1MTgsLTE1NTExNTg4ODQsLT
 k5NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcw
 MzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NT
 k2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEy
