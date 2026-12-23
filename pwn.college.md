@@ -225,7 +225,12 @@ hacker@dojo:~$
 
 ## Computing
 ### x86 programs
-moving its syscall number into the `rax` register to invoke the program and invoking the `syscall` instruction
+moving its syscall number into the `rax` register and invoking the `syscall` instruction to invoke the system call
+e.g: on x86, the code to exit a program is 60
+```
+mov rax, 60
+syscall
+```
 use `syscall` to exit a program
 - `rax` system call number: what to do
 - `rdi` ... code, how to do
@@ -236,10 +241,10 @@ Building an executable binary
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMTc2NTE1NDEyMywtMTcxNzk1MjI4OSwtMj
-EyOTYzMjUxOCwtMTU1MTE1ODg4NCwtOTk0OTc4MzA5LDEwMzYy
-MDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1NT
-czMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0
-ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MT
-MsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
+eyJoaXN0b3J5IjpbLTE4MDA2ODM0NTksLTE3MTc5NTIyODksLT
+IxMjk2MzI1MTgsLTE1NTExNTg4ODQsLTk5NDk3ODMwOSwxMDM2
+MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2NT
+U3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3NjYs
+NDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2ND
+EzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
 -->
