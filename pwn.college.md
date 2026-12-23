@@ -229,13 +229,15 @@ use `syscall` to exit a program
 - `rax` system call number: what to do
 - `rdi` ... code, how to do
 Building an executable binary
+`as -o program.o program.s`
+`ld -o program program.o`
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNjI1NTgyMzQ3LC0xNzE3OTUyMjg5LC0yMT
-I5NjMyNTE4LC0xNTUxMTU4ODg0LC05OTQ5NzgzMDksMTAzNjIw
-ODY3MSwtMTQ2MTk3Mjk4OCwtMTM3MDMwNjU3NCwtNTcwNjU1Nz
-MwLDE2OTY4OTU5MTQsLTEzOTM2NzU5NjgsNTEyMTExNzY2LDQ4
-ODk4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MDY3NjQxMy
-wtMTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbLTM2NTQzODUyOCwtMTcxNzk1MjI4OSwtMj
+EyOTYzMjUxOCwtMTU1MTE1ODg4NCwtOTk0OTc4MzA5LDEwMzYy
+MDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1NT
+czMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0
+ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2NzY0MT
+MsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
 -->
