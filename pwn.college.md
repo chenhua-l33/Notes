@@ -239,12 +239,16 @@ Building an executable binary
 `ld -o program program.o`
 `ELF` - executable and linkable format - which is the program in the end
 
+`Instruction`: `operation` and `operand`
+
+
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE4MDA2ODM0NTksLTE3MTc5NTIyODksLT
-IxMjk2MzI1MTgsLTE1NTExNTg4ODQsLTk5NDk3ODMwOSwxMDM2
-MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2NT
-U3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3NjYs
-NDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2ND
-EzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbLTE2NjA0OTU1NjAsLTE4MDA2ODM0NTksLT
+E3MTc5NTIyODksLTIxMjk2MzI1MTgsLTE1NTExNTg4ODQsLTk5
+NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcwMz
+A2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NTk2
+OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMT
+E5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+
 -->
