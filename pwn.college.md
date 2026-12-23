@@ -228,13 +228,14 @@ hacker@dojo:~$
 use `syscall` to exit a program
 - `rax` system call number: what to do
 - `rdi` ... code, how to do
+Building an executable binary
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE3MTc5NTIyODksLTIxMjk2MzI1MTgsLT
-E1NTExNTg4ODQsLTk5NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYx
-OTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NT
-kxNCwtMTM5MzY3NTk2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIz
-ODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMj
-QxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbNjI1NTgyMzQ3LC0xNzE3OTUyMjg5LC0yMT
+I5NjMyNTE4LC0xNTUxMTU4ODg0LC05OTQ5NzgzMDksMTAzNjIw
+ODY3MSwtMTQ2MTk3Mjk4OCwtMTM3MDMwNjU3NCwtNTcwNjU1Nz
+MwLDE2OTY4OTU5MTQsLTEzOTM2NzU5NjgsNTEyMTExNzY2LDQ4
+ODk4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOTgzLDE0MDY3NjQxMy
+wtMTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
 -->
