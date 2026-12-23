@@ -231,10 +231,11 @@ use `syscall` to exit a program
 Building an executable binary
 `as -o program.o program.s`
 `ld -o program program.o`
+`ELF` - executable and linkable format - which is the program in the end
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTM2NTQzODUyOCwtMTcxNzk1MjI4OSwtMj
+eyJoaXN0b3J5IjpbLTMxMjgyODMyNCwtMTcxNzk1MjI4OSwtMj
 EyOTYzMjUxOCwtMTU1MTE1ODg4NCwtOTk0OTc4MzA5LDEwMzYy
 MDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1NT
 czMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0
