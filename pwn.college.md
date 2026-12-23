@@ -243,17 +243,17 @@ Building an executable binary
 
 Computers handle `data`:
 - data directly given as part of instruction
-- data it's actively working on
+- data close at hand
 - data in storage
 
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMzA2MDI4ODE4LC0xODAwNjgzNDU5LC0xNz
-E3OTUyMjg5LC0yMTI5NjMyNTE4LC0xNTUxMTU4ODg0LC05OTQ5
-NzgzMDksMTAzNjIwODY3MSwtMTQ2MTk3Mjk4OCwtMTM3MDMwNj
-U3NCwtNTcwNjU1NzMwLDE2OTY4OTU5MTQsLTEzOTM2NzU5Njgs
-NTEyMTExNzY2LDQ4ODk4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOT
-gzLDE0MDY3NjQxMywtMTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
+eyJoaXN0b3J5IjpbLTE3NDMxNTk0NiwtMTgwMDY4MzQ1OSwtMT
+cxNzk1MjI4OSwtMjEyOTYzMjUxOCwtMTU1MTE1ODg4NCwtOTk0
+OTc4MzA5LDEwMzYyMDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMD
+Y1NzQsLTU3MDY1NTczMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4
+LDUxMjExMTc2Niw0ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMT
+k4MywxNDA2NzY0MTMsLTE5MjYwODIyNDEsODI2NDMxNTMxXX0=
 
 -->
