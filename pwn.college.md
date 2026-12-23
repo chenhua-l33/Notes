@@ -241,14 +241,19 @@ Building an executable binary
 
 `Instruction`: `operation` and `operand`
 
+Computers handle `data`:
+- data directly given as part of instruction
+- data it's actively working on
+- data in storage
+
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE2NjA0OTU1NjAsLTE4MDA2ODM0NTksLT
-E3MTc5NTIyODksLTIxMjk2MzI1MTgsLTE1NTExNTg4ODQsLTk5
-NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYxOTcyOTg4LC0xMzcwMz
-A2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwtMTM5MzY3NTk2
-OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMDk1MCwyNTEyMT
-E5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgyNjQzMTUzMV19
+eyJoaXN0b3J5IjpbMzA2MDI4ODE4LC0xODAwNjgzNDU5LC0xNz
+E3OTUyMjg5LC0yMTI5NjMyNTE4LC0xNTUxMTU4ODg0LC05OTQ5
+NzgzMDksMTAzNjIwODY3MSwtMTQ2MTk3Mjk4OCwtMTM3MDMwNj
+U3NCwtNTcwNjU1NzMwLDE2OTY4OTU5MTQsLTEzOTM2NzU5Njgs
+NTEyMTExNzY2LDQ4ODk4Nzc0NiwyMzgzMTA5NTAsMjUxMjExOT
+gzLDE0MDY3NjQxMywtMTkyNjA4MjI0MSw4MjY0MzE1MzFdfQ==
 
 -->
