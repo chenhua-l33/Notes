@@ -225,6 +225,7 @@ hacker@dojo:~$
 
 ## Computing
 ### x86 programs
+moving its syscall number into the `rax` register to invoke the program and invoking the `syscall` instruction
 use `syscall` to exit a program
 - `rax` system call number: what to do
 - `rdi` ... code, how to do
@@ -235,7 +236,7 @@ Building an executable binary
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTMxMjgyODMyNCwtMTcxNzk1MjI4OSwtMj
+eyJoaXN0b3J5IjpbMTc2NTE1NDEyMywtMTcxNzk1MjI4OSwtMj
 EyOTYzMjUxOCwtMTU1MTE1ODg4NCwtOTk0OTc4MzA5LDEwMzYy
 MDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3MDY1NT
 czMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMTc2Niw0
