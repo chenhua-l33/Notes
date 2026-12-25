@@ -246,15 +246,18 @@ Computers handle `data`:
 - data close at hand
 - data in storage
 
-
+Dereference an address:
+`mov rdi, [rdi]`
+Derederence rid with 8 bytes offset:
+`mov rdi [rdi + 8]`
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbNDc5NzM0NTMyLC0xNzQzMTU5NDYsLTE4MD
-A2ODM0NTksLTE3MTc5NTIyODksLTIxMjk2MzI1MTgsLTE1NTEx
-NTg4ODQsLTk5NDk3ODMwOSwxMDM2MjA4NjcxLC0xNDYxOTcyOT
-g4LC0xMzcwMzA2NTc0LC01NzA2NTU3MzAsMTY5Njg5NTkxNCwt
-MTM5MzY3NTk2OCw1MTIxMTE3NjYsNDg4OTg3NzQ2LDIzODMxMD
-k1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0xOTI2MDgyMjQxLDgy
-NjQzMTUzMV19
+eyJoaXN0b3J5IjpbMjkyNDU1OTksNDc5NzM0NTMyLC0xNzQzMT
+U5NDYsLTE4MDA2ODM0NTksLTE3MTc5NTIyODksLTIxMjk2MzI1
+MTgsLTE1NTExNTg4ODQsLTk5NDk3ODMwOSwxMDM2MjA4NjcxLC
+0xNDYxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2NTU3MzAsMTY5
+Njg5NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3NjYsNDg4OTg3Nz
+Q2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0xOTI2
+MDgyMjQxXX0=
 -->
