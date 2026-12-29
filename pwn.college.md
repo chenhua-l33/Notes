@@ -250,14 +250,15 @@ Dereference an address:
 `mov rdi, [rdi]`
 Derederence rid with 8 bytes offset:
 `mov rdi [rdi + 8]`
+when a program starts, `rsp` points to data that represents the number of command-line arguments passed to the program (including the program name itself).
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbMjkyNDU1OTksNDc5NzM0NTMyLC0xNzQzMT
-U5NDYsLTE4MDA2ODM0NTksLTE3MTc5NTIyODksLTIxMjk2MzI1
-MTgsLTE1NTExNTg4ODQsLTk5NDk3ODMwOSwxMDM2MjA4NjcxLC
-0xNDYxOTcyOTg4LC0xMzcwMzA2NTc0LC01NzA2NTU3MzAsMTY5
-Njg5NTkxNCwtMTM5MzY3NTk2OCw1MTIxMTE3NjYsNDg4OTg3Nz
-Q2LDIzODMxMDk1MCwyNTEyMTE5ODMsMTQwNjc2NDEzLC0xOTI2
-MDgyMjQxXX0=
+eyJoaXN0b3J5IjpbLTQ2NzcwNjkxOCwyOTI0NTU5OSw0Nzk3Mz
+Q1MzIsLTE3NDMxNTk0NiwtMTgwMDY4MzQ1OSwtMTcxNzk1MjI4
+OSwtMjEyOTYzMjUxOCwtMTU1MTE1ODg4NCwtOTk0OTc4MzA5LD
+EwMzYyMDg2NzEsLTE0NjE5NzI5ODgsLTEzNzAzMDY1NzQsLTU3
+MDY1NTczMCwxNjk2ODk1OTE0LC0xMzkzNjc1OTY4LDUxMjExMT
+c2Niw0ODg5ODc3NDYsMjM4MzEwOTUwLDI1MTIxMTk4MywxNDA2
+NzY0MTNdfQ==
 -->
